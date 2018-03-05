@@ -20,4 +20,4 @@ Ich denke das kann man noch etwas hübscher machen. Die "Live"-Anzeige der Windr
 
 ### Historische Daten mit verschiedenen Beobachtungszeiträumen
 Im Moment kann man nur die letzten 6 Stunden ansehen und dort sind die Messdaten in 5-Minuten Schritte unterteilt (bzw. beim Regen in Stundenschritte).
-Vielleicht wäre es ganz nett wenn man den Zeitraum auswählen kann und auch die granularität, mit der der Durchschnitt gebildet wird. (Oder man nimmt hier - je nach länge des Zeitraumes - sensible defaults)
+Vielleicht wäre es ganz nett wenn man den Zeitraum auswählen kann und auch die Granularität, mit der der Durchschnitt gebildet wird. (Oder man nimmt hier - je nach länge des Zeitraumes - sensible defaults)
