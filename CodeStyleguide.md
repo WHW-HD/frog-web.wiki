@@ -17,6 +17,6 @@ Es gibt die Tasks
   Dieser liefert Verbesserungsvorschläge zur Codequalität
 
 - `npm run lint-fix`
-  Diser Task fixt Sachen die fixbar sind automatisch
+  Dieser Task fixt Sachen die fixbar sind automatisch
 
 Unser aktuelles Ruleset: [https://github.com/WHW-HD/frog-web/blob/master/.eslintrc](https://github.com/WHW-HD/frog-web/blob/master/.eslintrc)
