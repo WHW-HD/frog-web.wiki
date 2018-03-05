@@ -1,5 +1,22 @@
 # Hardware
 
+## Hardware Tasks
+
+ - Strom- und Sensorkabel im Gehäuse befestigen (Zugentlastung?) und abdichten (Silikon?)
+ - Stromkreis sollte noch mal von jemandem angeschaut werden, der von "Steckdosenstrom" Ahnung hat.
+ - Testlauf für ein paar Tage um zu prüfen, dass der Sensor zuverlässig durchläuft.
+ - Testen WLAN Verbindungsabbruch
+ - "Backdoor" einbauen um den Sensor über das Netz updaten zu können.
+
+## Mögliche weitere Sensoren
+ - Wassertemperatur
+ - Lufttemperatur
+ - Barometer
+ - Luftfeuchtigkeit
+ - Licht
+
+## Übersicht über die verwendete Hardware
+
 ### Raspberry PI Zero
 
 [![](https://cdn.sparkfun.com//assets/parts/1/2/2/3/2/14277-01.jpg)](https://shop.pimoroni.com/products/raspberry-pi-zero)
