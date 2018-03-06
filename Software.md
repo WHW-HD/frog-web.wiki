@@ -43,4 +43,4 @@ _AL: Eine Ideensammlung_
 Im Moment kann man nur die letzten 6 Stunden ansehen und dort sind die Messdaten in 5-Minuten Schritte unterteilt (bzw. beim Regen in Stundenschritte).
 Vielleicht wäre es ganz nett wenn man den Zeitraum auswählen kann und auch die Granularität, mit der der Durchschnitt gebildet wird. (Oder man nimmt hier - je nach länge des Zeitraumes - sensible defaults)
 
-_AL: Warum nicht den Regen auch auf 5 Minuten Basis anzeigen? Das liefert eine andere Information als man es schon über eine Wettervorhersage erhält. Was kann da der Sensor liefern?
+_AL: Warum nicht den Regen auch auf 5 Minuten Basis anzeigen? Das liefert eine andere Information als man es schon über eine Wettervorhersage erhält. Was kann da der Sensor liefern?_
